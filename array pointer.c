@@ -11,6 +11,5 @@ for (int i = 0; i < 5; i++) {
 printf("%d ", *(ptr + i)); // Access the element using pointer arithmetic
 }
 printf("\n");
-printf("\nCode by Jiya , Roll No:28250154\n");
 return 0;
 }
