@@ -13,7 +13,5 @@ int main() {
     }
 
     printf("Sum of digits = %d\n", sum);
-    printf("\nCode by Tannu , Roll No:28250170");
-
     return 0;
 }
