@@ -16,6 +16,5 @@ fprintf(file, "This is a test file.\n");
 // Close the file after writing
 fclose(file);
 printf("File '%s' created and data written successfully.\n",filename);
-printf("\nCode by Jiya , Roll No:28250154\n");
 return 0;
 }
