@@ -39,6 +39,5 @@ printf("Enter the source file name:");
 scanf("%s", source);
 //Call the function to copy the file
 copyFile (source, destination);
-printf("\nCode by Jiya , Roll No:28250154\n");
 return 0;
 }
