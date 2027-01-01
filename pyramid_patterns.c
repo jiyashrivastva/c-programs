@@ -75,7 +75,6 @@ int main()
     scanf("%d", &choice);
 
     printf("\n");
-     printf("Code by Jiya , Roll No:28250154\n");
 
     switch (choice)
     {
